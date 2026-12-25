@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Franciszek — CV // Marketing, Research &amp; AI Systems</title>
+  <meta name="description" content="CV of Franciszek (@mlodyjezyk) — Entry-level Marketing, Product Research &amp; AI Workflows." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --obsidian: #08090a;
+      --carbon: #101214;
+      --bone: #f2f2ee;
+      --volt: #d2ff00;
+      --muted: #9ca3af;
+      --dim: #6b7280;
+      --line: rgba(255, 255, 255, 0.12);
+      --font-display: 'Barlow Condensed', system-ui, sans-serif;
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-sans: 'Inter', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      background: var(--obsidian);
+      color: var(--bone);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      position: relative;
+      padding-bottom: 64px;
+    }
+
+    ::selection { background: var(--bone); color: #000; }
+    a { color: inherit; text-decoration: none; }
+
+    .cad-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 40%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 40%, transparent 100%);
+    }
+
+    /* Top Control Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid var(--line);
+      background: rgba(8, 9, 10, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .doc-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    .led {
+      width: 7px;
+      height: 7px;
+      background: var(--volt);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: var(--carbon);
+      padding: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--bone);
+      color: #000;
+      font-weight: 700;
+    }
+
+    .btn {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: var(--carbon);
+      color: var(--bone);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, color 0.2s;
+    }
+
+    .btn:hover { border-color: var(--bone); }
+
+    .btn-primary {
+      background: var(--bone);
+      border-color: var(--bone);
+      color: #000;
+    }
+
+    .btn-primary:hover { background: var(--volt); border-color: var(--volt); }
+
+    /* CV Sheet Container */
+    .cv-sheet {
+      max-width: 920px;
+      margin: 36px auto 0;
+      padding: 0 20px;
+    }
+
+    .sheet-frame {
+      position: relative;
+      border: 1px solid var(--line);
+      background: rgba(16, 18, 20, 0.94);
+      padding: 42px;
+    }
+
+    .tick {
+      position: absolute;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.22);
+      pointer-events: none;
+    }
+    .t-tl { top: 8px; left: 10px; }
+    .t-tr { top: 8px; right: 10px; }
+    .t-bl { bottom: 8px; left: 10px; }
+    .t-br { bottom: 8px; right: 10px; }
+
+    /* CV Header */
+    .cv-header {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 28px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 26px;
+      margin-bottom: 28px;
+      align-items: end;
+    }
+
+    .cv-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 7vw, 4.4rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 0.9;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+
+    .cv-role {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.55rem;
+      color: #d4d4d8;
+      line-height: 1.2;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 7px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .contact-list a:hover,
+    .contact-copy:hover { color: var(--bone); text-decoration: underline; }
+
+    .contact-copy {
+      background: none;
+      border: none;
+      color: var(--bone);
+      font: inherit;
+      cursor: pointer;
+      text-align: right;
+      padding: 0;
+    }
+
+    /* Two-column CV Body */
+    .cv-body {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 36px;
+    }
+
+    .cv-section { margin-bottom: 28px; }
+    .cv-section:last-child { margin-bottom: 0; }
+
+    .sec-title {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--bone);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 7px;
+      margin-bottom: 14px;
+    }
+
+    .summary {
+      font-size: 0.95rem;
+      color: #d4d4d8;
+      line-height: 1.65;
+    }
+
+    .entry {
+      margin-bottom: 18px;
+    }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .entry-title {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .entry-meta {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--dim);
+    }
+
+    .entry-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+
+    .bullets {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+    }
+
+    .bullets li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 0.88rem;
+      color: #c4c4cc;
+    }
+
+    .bullets li::before {
+      content: "■";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      font-size: 8px;
+      color: var(--muted);
+    }
+
+    /* Sidebar blocks */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: var(--obsidian);
+      padding: 5px 9px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: #e4e4e7;
+    }
+
+    .kv-list {
+      display: grid;
+      gap: 9px;
+      font-size: 0.86rem;
+      color: #c4c4cc;
+    }
+
+    .kv-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--dim);
+    }
+
+    .fullsite-box {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: var(--obsidian);
+      padding: 14px;
+      margin-top: 8px;
+    }
+
+    .fullsite-box p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .fullsite-link {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--volt);
+    }
+
+    .fullsite-link:hover { text-decoration: underline; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--bone);
+      color: #000;
+      padding: 9px 16px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 760px) {
+      .cv-header, .cv-body { grid-template-columns: 1fr; }
+      .contact-list, .contact-copy { text-align: left; }
+      .sheet-frame { padding: 24px 20px; }
+    }
+
+    /* Clean Black-on-White A4 PDF Print Mode */
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
+    @media print {
+      .topbar, .cad-grid, .toast, .tick, .no-print { display: none !important; }
+      html, body {
+        background: #ffffff !important;
+        color: #111111 !important;
+        padding: 0 !important;
+      }
+      .cv-sheet {
+        margin: 0 !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+      }
+      .sheet-frame {
+        border: none !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+      }
+      .cv-header {
+        border-bottom: 1.5px solid #111111 !important;
+        padding-bottom: 14px !important;
+        margin-bottom: 16px !important;
+      }
+      .cv-eyebrow, .entry-meta, .entry-sub, .kv-label, .contact-list, .contact-copy {
+        color: #444444 !important;
+      }
+      .cv-role, .summary, .bullets li, .kv-list {
+        color: #1a1a1a !important;
+      }
+      .sec-title {
+        color: #111111 !important;
+        border-bottom: 1px solid #cccccc !important;
+        margin-bottom: 9px !important;
+        padding-bottom: 4px !important;
+      }
+      .tag {
+        background: #f5f5f5 !important;
+        border: 1px solid #d4d4d4 !important;
+        color: #111111 !important;
+      }
+      .cv-section { margin-bottom: 16px !important; }
+      .entry { margin-bottom: 12px !important; }
+      .fullsite-box {
+        background: #fafafa !important;
+        border: 1px solid #cccccc !important;
+        padding: 10px !important;
+      }
+      .fullsite-link { color: #111111 !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cad-grid" aria-hidden="true"></div>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="doc-tag">
+        <span class="led"></span>
+        <span>CV // FRANCISZEK · POLAND</span>
+      </div>
+
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="pl">PL</button>
+        </div>
+        <button id="print-btn" type="button" class="btn btn-primary" data-i18n="btn_print">Save PDF / Print</button>
+        <a id="fullsite-nav" href="https://mlodyjezyk.vercel.app" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn_full">Full Site ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="cv-sheet">
+    <article class="sheet-frame">
+      <span class="tick t-tl">+</span>
+      <span class="tick t-tr">+</span>
+      <span class="tick t-bl">+</span>
+      <span class="tick t-br">+</span>
+
+      <header class="cv-header">
+        <div>
+          <div class="cv-eyebrow" data-i18n="cv_tag">CURRICULUM VITAE // ENTRY-LEVEL</div>
+          <h1>FRANCISZEK</h1>
+          <div class="cv-role" data-i18n="cv_role">Analytical marketing, product research &amp; AI workflows.</div>
+        </div>
+
+        <div class="contact-list">
+          <button id="copy-email" type="button" class="contact-copy">your.email@example.com</button>
+          <span data-i18n="loc">Poland (CET) · Available Remote / Hybrid</span>
+          <a href="https://x.com/xue_raw" target="_blank" rel="noopener noreferrer">x.com/xue_raw ↗</a>
+          <a href="https://github.com/mlodyjezyk" target="_blank" rel="noopener noreferrer">github.com/mlodyjezyk ↗</a>
+        </div>
+      </header>
+
+      <div class="cv-body">
+        <!-- Main Column -->
+        <div>
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_summary">01 // Profile</h2>
+            <p class="summary" data-i18n="summary_text">
+              17-year-old high school student in Poland looking for entry-level Marketing, Research, or Growth roles. Rather than padding a CV with inflated titles, I bring strong systems thinking, deep product &amp; market analysis, and hands-on experience building practical multi-model AI tooling.
+            </p>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_projects">02 // Projects &amp; Analytical Work</h2>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div class="entry-title" data-i18n="p1_title">Multi-Model Discord AI Assistant</div>
+                <div class="entry-meta">2024 — PRESENT</div>
+              </div>
+              <div class="entry-sub">Python · OpenAI-Compatible APIs · OpenRouter / Groq / Gemini / Ollama</div>
+              <ul class="bullets">
+                <li data-i18n="p1_b1">Designed task-based model routing separating general chat, product/gear comparisons, and web research instead of relying on one expensive default model.</li>
+                <li data-i18n="p1_b2">Implemented live web search with explicit source citations, scoped per-user/per-channel memory, cooldowns, and multi-provider fallbacks.</li>
+                <li data-i18n="p1_b3">Diagnosed silent token inflation on verbose reasoning models (Nemotron) and enforced context/output limits to control operating costs.</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div class="entry-title" data-i18n="p2_title">Product Positioning &amp; Market Research</div>
+                <div class="entry-meta" data-i18n="p2_meta">INDEPENDENT ANALYSIS</div>
+              </div>
+              <div class="entry-sub" data-i18n="p2_sub">Hardware / Peripherals · International Sourcing · Incentives</div>
+              <ul class="bullets">
+                <li data-i18n="p2_b1">Evaluate consumer hardware and DTC products by analyzing material trade-offs, engineering constraints, and what genuinely drives buyer trust over hype.</li>
+                <li data-i18n="p2_b2">Study international sourcing dynamics, cost structures, and how pricing and logistics shape brand positioning.</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div class="entry-title" data-i18n="p3_title">Full-Stack Personal Site &amp; AI Router Lab</div>
+                <div class="entry-meta">NEXT.JS · VERCEL</div>
+              </div>
+              <div class="entry-sub">Next.js 16 · TypeScript · Tailwind CSS · Motion · Server APIs</div>
+              <ul class="bullets">
+                <li data-i18n="p3_b1">Built an interactive full-stack personal site featuring a backend AI routing/cost simulator (/api/router-sim), rate-limited contact API, and cached GitHub telemetry.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_edu">03 // Education</h2>
+            <div class="entry">
+              <div class="entry-head">
+                <div class="entry-title" data-i18n="edu_title">High School · Poland</div>
+                <div class="entry-meta" data-i18n="edu_date">GRADUATING 2027</div>
+              </div>
+              <p class="summary" style="font-size:0.88rem; color:#c4c4cc;" data-i18n="edu_desc">
+                Completing secondary education while independently developing quantitative foundations, business English, and practical AI/web tooling skills.
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Sidebar -->
+        <aside>
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_skills">04 // Capabilities</h2>
+            <div id="skills-list" class="tag-list"></div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_langs">05 // Languages</h2>
+            <div class="kv-list">
+              <div>
+                <span class="kv-label" data-i18n="l1_lbl">Polish</span>
+                <span data-i18n="l1_val">Native</span>
+              </div>
+              <div>
+                <span class="kv-label" data-i18n="l2_lbl">English</span>
+                <span data-i18n="l2_val">Working / Professional</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_focus">06 // Target Roles</h2>
+            <div class="kv-list">
+              <span data-i18n="f1">Junior Marketing / Growth</span>
+              <span data-i18n="f2">Market &amp; Product Research</span>
+              <span data-i18n="f3">AI-Enabled Operations</span>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="sec-title" data-i18n="sec_interactive">07 // Interactive Site</h2>
+            <div class="fullsite-box">
+              <p data-i18n="fullsite_desc">
+                Live AI Router simulator, GitHub repository feed, and interactive teardown:
+              </p>
+              <a id="fullsite-box-link" href="https://mlodyjezyk.vercel.app" target="_blank" rel="noopener noreferrer" class="fullsite-link">
+                mlodyjezyk.vercel.app ↗
+              </a>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const CONTACT_EMAIL = 'your.email@example.com'; // <-- Replace with your real email
+    const FULL_SITE_URL = 'https://mlodyjezyk.vercel.app'; // <-- Replace with your real Vercel URL
+
+    const I18N = {
+      en: {
+        btn_print: 'Save PDF / Print',
+        btn_full: 'Full Site ↗',
+        cv_tag: 'CURRICULUM VITAE // ENTRY-LEVEL',
+        cv_role: 'Analytical marketing, product research & AI workflows.',
+        loc: 'Poland (CET) · Available Remote / Hybrid',
+        sec_summary: '01 // Profile',
+        summary_text: '17-year-old high school student in Poland looking for entry-level Marketing, Research, or Growth roles. Rather than padding a CV with inflated titles, I bring strong systems thinking, deep product & market analysis, and hands-on experience building practical multi-model AI tooling.',
+        sec_projects: '02 // Projects & Analytical Work',
+        p1_title: 'Multi-Model Discord AI Assistant',
+        p1_b1: 'Designed task-based model routing separating general chat, product/gear comparisons, and web research instead of relying on one expensive default model.',
+        p1_b2: 'Implemented live web search with explicit source citations, scoped per-user/per-channel memory, cooldowns, and multi-provider fallbacks.',
+        p1_b3: 'Diagnosed silent token inflation on verbose reasoning models (Nemotron) and enforced context/output limits to control operating costs.',
+        p2_title: 'Product Positioning & Market Research',
+        p2_meta: 'INDEPENDENT ANALYSIS',
+        p2_sub: 'Hardware / Peripherals · International Sourcing · Incentives',
+        p2_b1: 'Evaluate consumer hardware and DTC products by analyzing material trade-offs, engineering constraints, and what genuinely drives buyer trust over hype.',
+        p2_b2: 'Study international sourcing dynamics, cost structures, and how pricing and logistics shape brand positioning.',
+        p3_title: 'Full-Stack Personal Site & AI Router Lab',
+        p3_b1: 'Built an interactive full-stack personal site featuring a backend AI routing/cost simulator (/api/router-sim), rate-limited contact API, and cached GitHub telemetry.',
+        sec_edu: '03 // Education',
+        edu_title: 'High School · Poland',
+        edu_date: 'GRADUATING 2027',
+        edu_desc: 'Completing secondary education while independently developing quantitative foundations, business English, and practical AI/web tooling skills.',
+        sec_skills: '04 // Capabilities',
+        skills: ['Product Research', 'Competitor Analysis', 'AI Workflow Design', 'Multi-Provider APIs', 'Python', 'Cost Control', 'Next.js / HTML', 'Systems Thinking'],
+        sec_langs: '05 // Languages',
+        l1_lbl: 'Polish', l1_val: 'Native',
+        l2_lbl: 'English', l2_val: 'Working / Professional',
+        sec_focus: '06 // Target Roles',
+        f1: 'Junior Marketing / Growth',
+        f2: 'Market & Product Research',
+        f3: 'AI-Enabled Operations',
+        sec_interactive: '07 // Interactive Site',
+        fullsite_desc: 'Live AI Router simulator, GitHub repository feed, and interactive teardown:',
+        toast_copied: 'COPIED: '
+      },
+      pl: {
+        btn_print: 'Zapisz PDF / Drukuj',
+        btn_full: 'Pełna strona ↗',
+        cv_tag: 'CURRICULUM VITAE // POZIOM JUNIOR',
+        cv_role: 'Analityczny marketing, research produktów i workflow AI.',
+        loc: 'Polska (CET) · Praca zdalna / hybrydowa',
+        sec_summary: '01 // Profil',
+        summary_text: '17-letni uczeń liceum w Polsce szukający pierwszych ról w Marketingu, Researchu lub Growth. Zamiast wymyślonych stanowisk wnoszę myślenie systemowe, głęboką analizę produktów i rynku oraz praktyczne doświadczenie w budowie wielomodelowych narzędzi AI.',
+        sec_projects: '02 // Projekty i Praktyka Analityczna',
+        p1_title: 'Wielomodelowy Asystent AI na Discorda',
+        p1_b1: 'Zaprojektowałem routing modeli zależny od zadania (rozmowa, porównania sprzętu, research w sieci) zamiast polegać na jednym drogim modelu.',
+        p1_b2: 'Wdrożyłem wyszukiwanie w sieci z cytowaniem źródeł, izolowaną pamięć per kanał/użytkownik, cooldowny oraz fallbacki między dostawcami.',
+        p1_b3: 'Zdiagnozowałem cichy rozrost tokenów w gadatliwych modelach (Nemotron) i wprowadziłem limity kontekstu oraz długości odpowiedzi pod kontrolę kosztów.',
+        p2_title: 'Pozycjonowanie Produktów i Research Rynkowy',
+        p2_meta: 'ANALIZA WŁASNA',
+        p2_sub: 'Hardware / Peryferia · Sourcing Międzynarodowy · Ekonomia',
+        p2_b1: 'Analizuję produkty i sprzęt DTC pod kątem kompromisów materiałowych, ograniczeń inżynieryjnych oraz tego, co realnie buduje zaufanie kupującego zamiast pustego hype’u.',
+        p2_b2: 'Badam mechanikę międzynarodowego sourcingu, strukturę kosztów i wpływ logistyki na pozycjonowanie oferty.',
+        p3_title: 'Strona Full-Stack i Laboratorium Routingu AI',
+        p3_b1: 'Zbudowałem interaktywną stronę full-stack z backendowym symulatorem kosztów/routingu AI (/api/router-sim), API kontaktowym z limitem zapytań oraz telemetrią GitHub.',
+        sec_edu: '03 // Edukacja',
+        edu_title: 'Liceum Ogólnokształcące · Polska',
+        edu_date: 'MATURA 2027',
+        edu_desc: 'Nauka w szkole średniej połączona z samodzielnym rozwijaniem podstaw ilościowych, biznesowego angielskiego oraz praktycznych narzędzi AI/web.',
+        sec_skills: '04 // Kompetencje',
+        skills: ['Research Produktów', 'Analiza Konkurencji', 'Projektowanie Workflow AI', 'Multi-Provider API', 'Python', 'Kontrola Kosztów', 'Next.js / HTML', 'Myślenie Systemowe'],
+        sec_langs: '05 // Języki',
+        l1_lbl: 'Polski', l1_val: 'Ojczysty',
+        l2_lbl: 'Angielski', l2_val: 'Biegły / Biznesowy',
+        sec_focus: '06 // Docelowe Role',
+        f1: 'Junior Marketing / Growth',
+        f2: 'Research Rynku i Produktów',
+        f3: 'Operacje wspierane AI',
+        sec_interactive: '07 // Wersja Interaktywna',
+        fullsite_desc: 'Symulator routingu AI na żywo, repozytoria GitHub i pełne case studies:',
+        toast_copied: 'SKOPIOWANO: '
+      }
+    };
+
+    let lang = 'en';
+    try {
+      const saved = localStorage.getItem('cv_lang');
+      if (saved === 'pl' || saved === 'en') lang = saved;
+    } catch {}
+
+    const copyBtn = document.getElementById('copy-email');
+    copyBtn.textContent = CONTACT_EMAIL;
+
+    document.getElementById('fullsite-nav').href = FULL_SITE_URL;
+    const boxLink = document.getElementById('fullsite-box-link');
+    boxLink.href = FULL_SITE_URL;
+    boxLink.textContent = FULL_SITE_URL.replace(/^https?:\/\//, '') + ' ↗';
+
+    function applyLang(next) {
+      lang = next;
+      document.documentElement.lang = next;
+      try { localStorage.setItem('cv_lang', next); } catch {}
+
+      document.querySelectorAll('.lang-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.lang === next);
+      });
+
+      const d = I18N[next];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (d[key]) el.textContent = d[key];
+      });
+
+      const skillsEl = document.getElementById('skills-list');
+      skillsEl.innerHTML = '';
+      d.skills.forEach((s) => {
+        const span = document.createElement('span');
+        span.className = 'tag';
+        span.textContent = s;
+        skillsEl.appendChild(span);
+      });
+    }
+
+    document.querySelectorAll('.lang-btn').forEach((b) => {
+      b.addEventListener('click', () => applyLang(b.dataset.lang));
+    });
+
+    document.getElementById('print-btn').addEventListener('click', () => window.print());
+
+    const toast = document.getElementById('toast');
+    copyBtn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(CONTACT_EMAIL); } catch {}
+      toast.textContent = I18N[lang].toast_copied + CONTACT_EMAIL;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2200);
+    });
+
+    applyLang(lang);
+  </script>
+</body>
+</html>
