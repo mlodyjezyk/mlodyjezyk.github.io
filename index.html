@@ -619,79 +619,73 @@
     const FULL_SITE_URL = 'https://mlodyjezyk.vercel.app'; // <-- Replace with your real Vercel URL
 
     const I18N = {
-      en: {
-        btn_print: 'Save PDF / Print',
-        btn_full: 'Full Site ↗',
-        cv_tag: 'CURRICULUM VITAE // ENTRY-LEVEL',
-        cv_role: 'Analytical marketing, product research & AI workflows.',
-        loc: 'Poland (CET) · Available Remote / Hybrid',
-        sec_summary: '01 // Profile',
-        summary_text: '17-year-old high school student in Poland looking for entry-level Marketing, Research, or Growth roles. Rather than padding a CV with inflated titles, I bring strong systems thinking, deep product & market analysis, and hands-on experience building practical multi-model AI tooling.',
-        sec_projects: '02 // Projects & Analytical Work',
-        p1_title: 'Multi-Model Discord AI Assistant',
-        p1_b1: 'Designed task-based model routing separating general chat, product/gear comparisons, and web research instead of relying on one expensive default model.',
-        p1_b2: 'Implemented live web search with explicit source citations, scoped per-user/per-channel memory, cooldowns, and multi-provider fallbacks.',
-        p1_b3: 'Diagnosed silent token inflation on verbose reasoning models (Nemotron) and enforced context/output limits to control operating costs.',
-        p2_title: 'Product Positioning & Market Research',
-        p2_meta: 'INDEPENDENT ANALYSIS',
-        p2_sub: 'Hardware / Peripherals · International Sourcing · Incentives',
-        p2_b1: 'Evaluate consumer hardware and DTC products by analyzing material trade-offs, engineering constraints, and what genuinely drives buyer trust over hype.',
-        p2_b2: 'Study international sourcing dynamics, cost structures, and how pricing and logistics shape brand positioning.',
-        p3_title: 'Full-Stack Personal Site & AI Router Lab',
-        p3_b1: 'Built an interactive full-stack personal site featuring a backend AI routing/cost simulator (/api/router-sim), rate-limited contact API, and cached GitHub telemetry.',
-        sec_edu: '03 // Education',
-        edu_title: 'High School · Poland',
-        edu_date: 'GRADUATING 2027',
-        edu_desc: 'Completing secondary education while independently developing quantitative foundations, business English, and practical AI/web tooling skills.',
-        sec_skills: '04 // Capabilities',
-        skills: ['Product Research', 'Competitor Analysis', 'AI Workflow Design', 'Multi-Provider APIs', 'Python', 'Cost Control', 'Next.js / HTML', 'Systems Thinking'],
-        sec_langs: '05 // Languages',
-        l1_lbl: 'Polish', l1_val: 'Native',
-        l2_lbl: 'English', l2_val: 'Working / Professional',
-        sec_focus: '06 // Target Roles',
-        f1: 'Junior Marketing / Growth',
-        f2: 'Market & Product Research',
-        f3: 'AI-Enabled Operations',
-        sec_interactive: '07 // Interactive Site',
-        fullsite_desc: 'Live AI Router simulator, GitHub repository feed, and interactive teardown:',
-        toast_copied: 'COPIED: '
-      },
-      pl: {
-        btn_print: 'Zapisz PDF / Drukuj',
-        btn_full: 'Pełna strona ↗',
-        cv_tag: 'CURRICULUM VITAE // POZIOM JUNIOR',
-        cv_role: 'Analityczny marketing, research produktów i workflow AI.',
-        loc: 'Polska (CET) · Praca zdalna / hybrydowa',
-        sec_summary: '01 // Profil',
-        summary_text: '17-letni uczeń liceum w Polsce szukający pierwszych ról w Marketingu, Researchu lub Growth. Zamiast wymyślonych stanowisk wnoszę myślenie systemowe, głęboką analizę produktów i rynku oraz praktyczne doświadczenie w budowie wielomodelowych narzędzi AI.',
-        sec_projects: '02 // Projekty i Praktyka Analityczna',
-        p1_title: 'Wielomodelowy Asystent AI na Discorda',
-        p1_b1: 'Zaprojektowałem routing modeli zależny od zadania (rozmowa, porównania sprzętu, research w sieci) zamiast polegać na jednym drogim modelu.',
-        p1_b2: 'Wdrożyłem wyszukiwanie w sieci z cytowaniem źródeł, izolowaną pamięć per kanał/użytkownik, cooldowny oraz fallbacki między dostawcami.',
-        p1_b3: 'Zdiagnozowałem cichy rozrost tokenów w gadatliwych modelach (Nemotron) i wprowadziłem limity kontekstu oraz długości odpowiedzi pod kontrolę kosztów.',
-        p2_title: 'Pozycjonowanie Produktów i Research Rynkowy',
-        p2_meta: 'ANALIZA WŁASNA',
-        p2_sub: 'Hardware / Peryferia · Sourcing Międzynarodowy · Ekonomia',
-        p2_b1: 'Analizuję produkty i sprzęt DTC pod kątem kompromisów materiałowych, ograniczeń inżynieryjnych oraz tego, co realnie buduje zaufanie kupującego zamiast pustego hype’u.',
-        p2_b2: 'Badam mechanikę międzynarodowego sourcingu, strukturę kosztów i wpływ logistyki na pozycjonowanie oferty.',
-        p3_title: 'Strona Full-Stack i Laboratorium Routingu AI',
-        p3_b1: 'Zbudowałem interaktywną stronę full-stack z backendowym symulatorem kosztów/routingu AI (/api/router-sim), API kontaktowym z limitem zapytań oraz telemetrią GitHub.',
-        sec_edu: '03 // Edukacja',
-        edu_title: 'Liceum Ogólnokształcące · Polska',
-        edu_date: 'MATURA 2027',
-        edu_desc: 'Nauka w szkole średniej połączona z samodzielnym rozwijaniem podstaw ilościowych, biznesowego angielskiego oraz praktycznych narzędzi AI/web.',
-        sec_skills: '04 // Kompetencje',
-        skills: ['Research Produktów', 'Analiza Konkurencji', 'Projektowanie Workflow AI', 'Multi-Provider API', 'Python', 'Kontrola Kosztów', 'Next.js / HTML', 'Myślenie Systemowe'],
-        sec_langs: '05 // Języki',
-        l1_lbl: 'Polski', l1_val: 'Ojczysty',
-        l2_lbl: 'Angielski', l2_val: 'Biegły / Biznesowy',
-        sec_focus: '06 // Docelowe Role',
-        f1: 'Junior Marketing / Growth',
-        f2: 'Research Rynku i Produktów',
-        f3: 'Operacje wspierane AI',
-        sec_interactive: '07 // Wersja Interaktywna',
-        fullsite_desc: 'Symulator routingu AI na żywo, repozytoria GitHub i pełne case studies:',
-        toast_copied: 'SKOPIOWANO: '
+```js
+en: {
+  btn_print: 'Save PDF / Print',
+  btn_full: 'Full Site ↗',
+  cv_tag: 'CURRICULUM VITAE // ENTRY-LEVEL',
+  cv_role: 'Marketing, product research & technology.',
+  loc: 'Poland (CET) · Open to Remote / Hybrid',
+
+  sec_summary: '01 // About me',
+  summary_text: "I'm a 17-year-old high school student from Poland, graduating in 2027. I'm interested in technology, business, marketing and how products actually work. I like digging into products, comparing solutions, understanding how companies operate and figuring out why some ideas work better than others. I've also been building my own AI and web projects and I'm looking for an opportunity to gain my first professional experience.",
+
+  sec_projects: '02 // Projects & Things I've Worked On',
+
+  p1_title: 'Discord AI Assistant',
+  p1_b1: 'Built a Discord bot using different AI models for different tasks, including conversations, product discussions and web research.',
+  p1_b2: 'Worked with several AI providers, added web search with source links and experimented with different ways of managing conversation history.',
+  p1_b3: 'Tested different models, compared their speed and costs, and worked on reducing unnecessary token usage.',
+
+  p2_title: 'Product Research & Market Analysis',
+  p2_meta: 'INDEPENDENT INTEREST & RESEARCH',
+  p2_sub: 'Consumer Tech · Gaming Peripherals · Business',
+  p2_b1: 'Regularly research and compare consumer technology and gaming peripherals, looking at specifications, materials, design choices and real-world differences between products.',
+  p2_b2: 'Interested in how products are priced, marketed and sold, as well as how sourcing, production and logistics affect the final offer.',
+
+  p3_title: 'Personal Website & AI Experiments',
+  p3_b1: 'Built my own interactive website with Next.js, including an AI routing simulator, a contact form with basic request limits and GitHub data integration.',
+
+  sec_edu: '03 // Education',
+  edu_title: 'High School · Poland',
+  edu_date: 'GRADUATING 2027',
+  edu_desc: 'Currently completing secondary education. I also spend time learning independently, mainly around technology, business, economics and programming.',
+
+  sec_skills: '04 // Skills & Tools',
+  skills: [
+    'Product Research',
+    'Market Research',
+    'Competitor Research',
+    'AI Tools & APIs',
+    'Python',
+    'Next.js',
+    'HTML',
+    'Working with AI Models'
+  ],
+
+  sec_langs: '05 // Languages',
+  l1_lbl: 'Polish', l1_val: 'Native',
+  l2_lbl: 'English', l2_val: 'Good working proficiency',
+
+  sec_focus: '06 // Areas of Interest',
+  f1: 'Marketing & Social Media',
+  f2: 'Product & Market Research',
+  f3: 'Technology & AI',
+
+  sec_interactive: '07 // Interactive Site',
+  fullsite_desc: 'AI routing simulator, GitHub activity and more:',
+  toast_copied: 'COPIED: '
+},
+
+pl: {
+  btn_print: 'Zapisz PDF / Drukuj',
+  btn_full: 'Pełna strona ↗',
+  cv_tag: 'CURRICULUM VITAE // POZIOM JUNIOR',
+  cv_role: 'Marketing, research produktów i technologia.',
+  loc: 'Polska (CET) · Praca zdalna / hybrydowa',
+
+  sec_summary: '01 // O mnie',
+  summary_text: 'Jestem 17-letnim uczniem liceum w Polsce, maturę zdaję w 2027 roku. Interesuję się technologią, biznesem, marketingiem i tym, jak działają produkty. Lubię dokładniej analizować sprzęt, porównywać rozwiązania, sprawdzać, jak działają firmy i dlaczego jedne pomysły sprawdzają się lepiej od innych. Poza tym rozwijam własne projekty związane z AI i tworzeniem
       }
     };
 
