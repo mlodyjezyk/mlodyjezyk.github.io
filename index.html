@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Franciszek — CV // Marketing, Research &amp; AI Systems</title>
-  <meta name="description" content="CV of Franciszek (@mlodyjezyk) — Entry-level Marketing, Product Research &amp; AI Workflows." />
+  <title>Franciszek — CV // Marketing, Research &amp; AI</title>
+  <meta name="description" content="CV of Franciszek — Entry-level Marketing, Product Research &amp; Technology." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,7 +57,6 @@
       -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 40%, transparent 100%);
     }
 
-    /* Top Control Bar */
     .topbar {
       position: sticky;
       top: 0;
@@ -90,18 +89,9 @@
       color: var(--muted);
     }
 
-    .led {
-      width: 7px;
-      height: 7px;
-      background: var(--volt);
-    }
+    .led { width: 7px; height: 7px; background: var(--volt); }
 
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     .lang-switch {
       display: inline-flex;
@@ -120,11 +110,7 @@
       cursor: pointer;
     }
 
-    .lang-btn.active {
-      background: var(--bone);
-      color: #000;
-      font-weight: 700;
-    }
+    .lang-btn.active { background: var(--bone); color: #000; font-weight: 700; }
 
     .btn {
       border: 1px solid rgba(255, 255, 255, 0.2);
@@ -141,21 +127,10 @@
     }
 
     .btn:hover { border-color: var(--bone); }
-
-    .btn-primary {
-      background: var(--bone);
-      border-color: var(--bone);
-      color: #000;
-    }
-
+    .btn-primary { background: var(--bone); border-color: var(--bone); color: #000; }
     .btn-primary:hover { background: var(--volt); border-color: var(--volt); }
 
-    /* CV Sheet Container */
-    .cv-sheet {
-      max-width: 920px;
-      margin: 36px auto 0;
-      padding: 0 20px;
-    }
+    .cv-sheet { max-width: 920px; margin: 36px auto 0; padding: 0 20px; }
 
     .sheet-frame {
       position: relative;
@@ -176,7 +151,6 @@
     .t-bl { bottom: 8px; left: 10px; }
     .t-br { bottom: 8px; right: 10px; }
 
-    /* CV Header */
     .cv-header {
       display: grid;
       grid-template-columns: 1.3fr 0.7fr;
@@ -223,8 +197,7 @@
       text-align: right;
     }
 
-    .contact-list a:hover,
-    .contact-copy:hover { color: var(--bone); text-decoration: underline; }
+    .contact-list a:hover, .contact-copy:hover { color: var(--bone); text-decoration: underline; }
 
     .contact-copy {
       background: none;
@@ -236,13 +209,7 @@
       padding: 0;
     }
 
-    /* Two-column CV Body */
-    .cv-body {
-      display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 36px;
-    }
-
+    .cv-body { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; }
     .cv-section { margin-bottom: 28px; }
     .cv-section:last-child { margin-bottom: 0; }
 
@@ -257,15 +224,8 @@
       margin-bottom: 14px;
     }
 
-    .summary {
-      font-size: 0.95rem;
-      color: #d4d4d8;
-      line-height: 1.65;
-    }
-
-    .entry {
-      margin-bottom: 18px;
-    }
+    .summary { font-size: 0.95rem; color: #d4d4d8; line-height: 1.65; }
+    .entry { margin-bottom: 18px; }
     .entry:last-child { margin-bottom: 0; }
 
     .entry-head {
@@ -300,11 +260,7 @@
       margin-bottom: 7px;
     }
 
-    .bullets {
-      list-style: none;
-      display: grid;
-      gap: 6px;
-    }
+    .bullets { list-style: none; display: grid; gap: 6px; }
 
     .bullets li {
       position: relative;
@@ -322,12 +278,7 @@
       color: var(--muted);
     }
 
-    /* Sidebar blocks */
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .tag {
       border: 1px solid rgba(255, 255, 255, 0.14);
@@ -338,12 +289,7 @@
       color: #e4e4e7;
     }
 
-    .kv-list {
-      display: grid;
-      gap: 9px;
-      font-size: 0.86rem;
-      color: #c4c4cc;
-    }
+    .kv-list { display: grid; gap: 9px; font-size: 0.86rem; color: #c4c4cc; }
 
     .kv-label {
       display: block;
@@ -353,31 +299,6 @@
       letter-spacing: 0.12em;
       color: var(--dim);
     }
-
-    .fullsite-box {
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      background: var(--obsidian);
-      padding: 14px;
-      margin-top: 8px;
-    }
-
-    .fullsite-box p {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    .fullsite-link {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--volt);
-    }
-
-    .fullsite-link:hover { text-decoration: underline; }
 
     .toast {
       position: fixed;
@@ -403,59 +324,20 @@
       .sheet-frame { padding: 24px 20px; }
     }
 
-    /* Clean Black-on-White A4 PDF Print Mode */
-    @page {
-      size: A4;
-      margin: 12mm;
-    }
+    @page { size: A4; margin: 12mm; }
 
     @media print {
-      .topbar, .cad-grid, .toast, .tick, .no-print { display: none !important; }
-      html, body {
-        background: #ffffff !important;
-        color: #111111 !important;
-        padding: 0 !important;
-      }
-      .cv-sheet {
-        margin: 0 !important;
-        padding: 0 !important;
-        max-width: 100% !important;
-      }
-      .sheet-frame {
-        border: none !important;
-        background: #ffffff !important;
-        padding: 0 !important;
-      }
-      .cv-header {
-        border-bottom: 1.5px solid #111111 !important;
-        padding-bottom: 14px !important;
-        margin-bottom: 16px !important;
-      }
-      .cv-eyebrow, .entry-meta, .entry-sub, .kv-label, .contact-list, .contact-copy {
-        color: #444444 !important;
-      }
-      .cv-role, .summary, .bullets li, .kv-list {
-        color: #1a1a1a !important;
-      }
-      .sec-title {
-        color: #111111 !important;
-        border-bottom: 1px solid #cccccc !important;
-        margin-bottom: 9px !important;
-        padding-bottom: 4px !important;
-      }
-      .tag {
-        background: #f5f5f5 !important;
-        border: 1px solid #d4d4d4 !important;
-        color: #111111 !important;
-      }
+      .topbar, .cad-grid, .toast, .tick { display: none !important; }
+      html, body { background: #ffffff !important; color: #111111 !important; padding: 0 !important; }
+      .cv-sheet { margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
+      .sheet-frame { border: none !important; background: #ffffff !important; padding: 0 !important; }
+      .cv-header { border-bottom: 1.5px solid #111111 !important; padding-bottom: 14px !important; margin-bottom: 16px !important; }
+      .cv-eyebrow, .entry-meta, .entry-sub, .kv-label, .contact-list, .contact-copy { color: #444444 !important; }
+      .cv-role, .summary, .bullets li, .kv-list { color: #1a1a1a !important; }
+      .sec-title { color: #111111 !important; border-bottom: 1px solid #cccccc !important; margin-bottom: 9px !important; padding-bottom: 4px !important; }
+      .tag { background: #f5f5f5 !important; border: 1px solid #d4d4d4 !important; color: #111111 !important; }
       .cv-section { margin-bottom: 16px !important; }
       .entry { margin-bottom: 12px !important; }
-      .fullsite-box {
-        background: #fafafa !important;
-        border: 1px solid #cccccc !important;
-        padding: 10px !important;
-      }
-      .fullsite-link { color: #111111 !important; }
     }
   </style>
 </head>
@@ -475,7 +357,6 @@
           <button type="button" class="lang-btn" data-lang="pl">PL</button>
         </div>
         <button id="print-btn" type="button" class="btn btn-primary" data-i18n="btn_print">Save PDF / Print</button>
-        <a id="fullsite-nav" href="https://mlodyjezyk.vercel.app" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="btn_full">Full Site ↗</a>
       </div>
     </div>
   </div>
@@ -491,11 +372,11 @@
         <div>
           <div class="cv-eyebrow" data-i18n="cv_tag">CURRICULUM VITAE // ENTRY-LEVEL</div>
           <h1>FRANCISZEK</h1>
-          <div class="cv-role" data-i18n="cv_role">Analytical marketing, product research &amp; AI workflows.</div>
+          <div class="cv-role" data-i18n="cv_role">Marketing, product research &amp; technology.</div>
         </div>
 
         <div class="contact-list">
-          <button id="copy-email" type="button" class="contact-copy">your.email@example.com</button>
+          <button id="copy-email" type="button" class="contact-copy">franek.brzecki@gmail.com</button>
           <span data-i18n="loc">Poland (CET) · Available Remote / Hybrid</span>
           <a href="https://x.com/xue_raw" target="_blank" rel="noopener noreferrer">x.com/xue_raw ↗</a>
           <a href="https://github.com/mlodyjezyk" target="_blank" rel="noopener noreferrer">github.com/mlodyjezyk ↗</a>
@@ -503,12 +384,11 @@
       </header>
 
       <div class="cv-body">
-        <!-- Main Column -->
         <div>
           <section class="cv-section">
-            <h2 class="sec-title" data-i18n="sec_summary">01 // Profile</h2>
+            <h2 class="sec-title" data-i18n="sec_summary">01 // About me</h2>
             <p class="summary" data-i18n="summary_text">
-              17-year-old high school student in Poland looking for entry-level Marketing, Research, or Growth roles. Rather than padding a CV with inflated titles, I bring strong systems thinking, deep product &amp; market analysis, and hands-on experience building practical multi-model AI tooling.
+              I'm a 17-year-old high school student from Poland, graduating in 2027. I'm interested in technology, business, marketing and how products actually work. I enjoy researching products, comparing solutions, looking into how companies operate and understanding what makes certain products and business ideas successful. I've also been involved in developing AI-based tools and experimenting with different technologies. I'm currently looking for my first professional opportunity.
             </p>
           </section>
 
@@ -517,37 +397,25 @@
 
             <div class="entry">
               <div class="entry-head">
-                <div class="entry-title" data-i18n="p1_title">Multi-Model Discord AI Assistant</div>
-                <div class="entry-meta">2024 — PRESENT</div>
+                <div class="entry-title" data-i18n="p1_title">AI-Powered Discord Assistant</div>
               </div>
-              <div class="entry-sub">Python · OpenAI-Compatible APIs · OpenRouter / Groq / Gemini / Ollama</div>
+              <div class="entry-sub" data-i18n="p1_sub">AI-assisted development · Model routing · OpenRouter / Groq / Gemini</div>
               <ul class="bullets">
-                <li data-i18n="p1_b1">Designed task-based model routing separating general chat, product/gear comparisons, and web research instead of relying on one expensive default model.</li>
-                <li data-i18n="p1_b2">Implemented live web search with explicit source citations, scoped per-user/per-channel memory, cooldowns, and multi-provider fallbacks.</li>
-                <li data-i18n="p1_b3">Diagnosed silent token inflation on verbose reasoning models (Nemotron) and enforced context/output limits to control operating costs.</li>
+                <li data-i18n="p1_b1">Worked on developing and configuring a Discord AI assistant using multiple AI providers and models for different tasks, including conversations, product discussions and web research.</li>
+                <li data-i18n="p1_b2">Worked on task-based model routing, web search with source links, conversation memory, cooldowns and fallback options between providers.</li>
+                <li data-i18n="p1_b3">Tested different models, compared their performance, speed and costs, and worked on reducing unnecessary token usage and keeping operating costs under control.</li>
               </ul>
             </div>
 
             <div class="entry">
               <div class="entry-head">
-                <div class="entry-title" data-i18n="p2_title">Product Positioning &amp; Market Research</div>
-                <div class="entry-meta" data-i18n="p2_meta">INDEPENDENT ANALYSIS</div>
+                <div class="entry-title" data-i18n="p2_title">Product Research &amp; Market Analysis</div>
+                <div class="entry-meta" data-i18n="p2_meta">INDEPENDENT RESEARCH</div>
               </div>
-              <div class="entry-sub" data-i18n="p2_sub">Hardware / Peripherals · International Sourcing · Incentives</div>
+              <div class="entry-sub" data-i18n="p2_sub">Consumer Technology · Gaming Peripherals · International Sourcing</div>
               <ul class="bullets">
-                <li data-i18n="p2_b1">Evaluate consumer hardware and DTC products by analyzing material trade-offs, engineering constraints, and what genuinely drives buyer trust over hype.</li>
-                <li data-i18n="p2_b2">Study international sourcing dynamics, cost structures, and how pricing and logistics shape brand positioning.</li>
-              </ul>
-            </div>
-
-            <div class="entry">
-              <div class="entry-head">
-                <div class="entry-title" data-i18n="p3_title">Full-Stack Personal Site &amp; AI Router Lab</div>
-                <div class="entry-meta">NEXT.JS · VERCEL</div>
-              </div>
-              <div class="entry-sub">Next.js 16 · TypeScript · Tailwind CSS · Motion · Server APIs</div>
-              <ul class="bullets">
-                <li data-i18n="p3_b1">Built an interactive full-stack personal site featuring a backend AI routing/cost simulator (/api/router-sim), rate-limited contact API, and cached GitHub telemetry.</li>
+                <li data-i18n="p2_b1">Research and compare consumer technology and gaming peripherals, looking at specifications, materials, design choices, engineering trade-offs and real differences between products.</li>
+                <li data-i18n="p2_b2">Explore how products are priced, marketed and sold, including international sourcing, production costs, logistics and how these factors influence the final offer.</li>
               </ul>
             </div>
           </section>
@@ -560,16 +428,15 @@
                 <div class="entry-meta" data-i18n="edu_date">GRADUATING 2027</div>
               </div>
               <p class="summary" style="font-size:0.88rem; color:#c4c4cc;" data-i18n="edu_desc">
-                Completing secondary education while independently developing quantitative foundations, business English, and practical AI/web tooling skills.
+                Completing secondary education while independently exploring technology, business, economics and programming.
               </p>
             </div>
           </section>
         </div>
 
-        <!-- Sidebar -->
         <aside>
           <section class="cv-section">
-            <h2 class="sec-title" data-i18n="sec_skills">04 // Capabilities</h2>
+            <h2 class="sec-title" data-i18n="sec_skills">04 // Skills &amp; Tools</h2>
             <div id="skills-list" class="tag-list"></div>
           </section>
 
@@ -582,29 +449,17 @@
               </div>
               <div>
                 <span class="kv-label" data-i18n="l2_lbl">English</span>
-                <span data-i18n="l2_val">Working / Professional</span>
+                <span data-i18n="l2_val">Working proficiency</span>
               </div>
             </div>
           </section>
 
           <section class="cv-section">
-            <h2 class="sec-title" data-i18n="sec_focus">06 // Target Roles</h2>
+            <h2 class="sec-title" data-i18n="sec_focus">06 // Areas of Interest</h2>
             <div class="kv-list">
               <span data-i18n="f1">Junior Marketing / Growth</span>
-              <span data-i18n="f2">Market &amp; Product Research</span>
-              <span data-i18n="f3">AI-Enabled Operations</span>
-            </div>
-          </section>
-
-          <section class="cv-section">
-            <h2 class="sec-title" data-i18n="sec_interactive">07 // Interactive Site</h2>
-            <div class="fullsite-box">
-              <p data-i18n="fullsite_desc">
-                Live AI Router simulator, GitHub repository feed, and interactive teardown:
-              </p>
-              <a id="fullsite-box-link" href="https://mlodyjezyk.vercel.app" target="_blank" rel="noopener noreferrer" class="fullsite-link">
-                mlodyjezyk.vercel.app ↗
-              </a>
+              <span data-i18n="f2">Product &amp; Market Research</span>
+              <span data-i18n="f3">Technology &amp; AI</span>
             </div>
           </section>
         </aside>
@@ -615,77 +470,74 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
-    const CONTACT_EMAIL = 'your.email@example.com'; // <-- Replace with your real email
-    const FULL_SITE_URL = 'https://mlodyjezyk.vercel.app'; // <-- Replace with your real Vercel URL
+    const CONTACT_EMAIL = 'franek.brzecki@gmail.com';
 
     const I18N = {
-```js
-en: {
-  btn_print: 'Save PDF / Print',
-  btn_full: 'Full Site ↗',
-  cv_tag: 'CURRICULUM VITAE // ENTRY-LEVEL',
-  cv_role: 'Marketing, product research & technology.',
-  loc: 'Poland (CET) · Open to Remote / Hybrid',
-
-  sec_summary: '01 // About me',
-  summary_text: "I'm a 17-year-old high school student from Poland, graduating in 2027. I'm interested in technology, business, marketing and how products actually work. I like digging into products, comparing solutions, understanding how companies operate and figuring out why some ideas work better than others. I've also been building my own AI and web projects and I'm looking for an opportunity to gain my first professional experience.",
-
-  sec_projects: '02 // Projects & Things I've Worked On',
-
-  p1_title: 'Discord AI Assistant',
-  p1_b1: 'Built a Discord bot using different AI models for different tasks, including conversations, product discussions and web research.',
-  p1_b2: 'Worked with several AI providers, added web search with source links and experimented with different ways of managing conversation history.',
-  p1_b3: 'Tested different models, compared their speed and costs, and worked on reducing unnecessary token usage.',
-
-  p2_title: 'Product Research & Market Analysis',
-  p2_meta: 'INDEPENDENT INTEREST & RESEARCH',
-  p2_sub: 'Consumer Tech · Gaming Peripherals · Business',
-  p2_b1: 'Regularly research and compare consumer technology and gaming peripherals, looking at specifications, materials, design choices and real-world differences between products.',
-  p2_b2: 'Interested in how products are priced, marketed and sold, as well as how sourcing, production and logistics affect the final offer.',
-
-  p3_title: 'Personal Website & AI Experiments',
-  p3_b1: 'Built my own interactive website with Next.js, including an AI routing simulator, a contact form with basic request limits and GitHub data integration.',
-
-  sec_edu: '03 // Education',
-  edu_title: 'High School · Poland',
-  edu_date: 'GRADUATING 2027',
-  edu_desc: 'Currently completing secondary education. I also spend time learning independently, mainly around technology, business, economics and programming.',
-
-  sec_skills: '04 // Skills & Tools',
-  skills: [
-    'Product Research',
-    'Market Research',
-    'Competitor Research',
-    'AI Tools & APIs',
-    'Python',
-    'Next.js',
-    'HTML',
-    'Working with AI Models'
-  ],
-
-  sec_langs: '05 // Languages',
-  l1_lbl: 'Polish', l1_val: 'Native',
-  l2_lbl: 'English', l2_val: 'Good working proficiency',
-
-  sec_focus: '06 // Areas of Interest',
-  f1: 'Marketing & Social Media',
-  f2: 'Product & Market Research',
-  f3: 'Technology & AI',
-
-  sec_interactive: '07 // Interactive Site',
-  fullsite_desc: 'AI routing simulator, GitHub activity and more:',
-  toast_copied: 'COPIED: '
-},
-
-pl: {
-  btn_print: 'Zapisz PDF / Drukuj',
-  btn_full: 'Pełna strona ↗',
-  cv_tag: 'CURRICULUM VITAE // POZIOM JUNIOR',
-  cv_role: 'Marketing, research produktów i technologia.',
-  loc: 'Polska (CET) · Praca zdalna / hybrydowa',
-
-  sec_summary: '01 // O mnie',
-  summary_text: 'Jestem 17-letnim uczniem liceum w Polsce, maturę zdaję w 2027 roku. Interesuję się technologią, biznesem, marketingiem i tym, jak działają produkty. Lubię dokładniej analizować sprzęt, porównywać rozwiązania, sprawdzać, jak działają firmy i dlaczego jedne pomysły sprawdzają się lepiej od innych. Poza tym rozwijam własne projekty związane z AI i tworzeniem
+      en: {
+        btn_print: 'Save PDF / Print',
+        cv_tag: 'CURRICULUM VITAE // ENTRY-LEVEL',
+        cv_role: 'Marketing, product research & technology.',
+        loc: 'Poland (CET) · Available Remote / Hybrid',
+        sec_summary: '01 // About me',
+        summary_text: "I'm a 17-year-old high school student from Poland, graduating in 2027. I'm interested in technology, business, marketing and how products actually work. I enjoy researching products, comparing solutions, looking into how companies operate and understanding what makes certain products and business ideas successful. I've also been involved in developing AI-based tools and experimenting with different technologies. I'm currently looking for my first professional opportunity.",
+        sec_projects: '02 // Projects & Analytical Work',
+        p1_title: 'AI-Powered Discord Assistant',
+        p1_sub: 'AI-assisted development · Model routing · OpenRouter / Groq / Gemini',
+        p1_b1: 'Worked on developing and configuring a Discord AI assistant using multiple AI providers and models for different tasks, including conversations, product discussions and web research.',
+        p1_b2: 'Worked on task-based model routing, web search with source links, conversation memory, cooldowns and fallback options between providers.',
+        p1_b3: 'Tested different models, compared their performance, speed and costs, and worked on reducing unnecessary token usage and keeping operating costs under control.',
+        p2_title: 'Product Research & Market Analysis',
+        p2_meta: 'INDEPENDENT RESEARCH',
+        p2_sub: 'Consumer Technology · Gaming Peripherals · International Sourcing',
+        p2_b1: 'Research and compare consumer technology and gaming peripherals, looking at specifications, materials, design choices, engineering trade-offs and real differences between products.',
+        p2_b2: 'Explore how products are priced, marketed and sold, including international sourcing, production costs, logistics and how these factors influence the final offer.',
+        sec_edu: '03 // Education',
+        edu_title: 'High School · Poland',
+        edu_date: 'GRADUATING 2027',
+        edu_desc: 'Completing secondary education while independently exploring technology, business, economics and programming.',
+        sec_skills: '04 // Skills & Tools',
+        skills: ['Product Research', 'Competitor Research', 'AI Tools & APIs', 'Model Testing', 'Prompt & Context Design', 'Cost Control', 'Sourcing & Pricing Research', 'Systems Thinking'],
+        sec_langs: '05 // Languages',
+        l1_lbl: 'Polish', l1_val: 'Native',
+        l2_lbl: 'English', l2_val: 'Working proficiency',
+        sec_focus: '06 // Areas of Interest',
+        f1: 'Junior Marketing / Growth',
+        f2: 'Product & Market Research',
+        f3: 'Technology & AI',
+        toast_copied: 'COPIED: '
+      },
+      pl: {
+        btn_print: 'Zapisz PDF / Drukuj',
+        cv_tag: 'CURRICULUM VITAE // POZIOM JUNIOR',
+        cv_role: 'Marketing, research produktów i technologia.',
+        loc: 'Polska (CET) · Praca zdalna / hybrydowa',
+        sec_summary: '01 // O mnie',
+        summary_text: 'Jestem 17-letnim uczniem liceum w Polsce, maturę zdaję w 2027 roku. Interesuję się technologią, biznesem, marketingiem i tym, jak działają produkty. Lubię dokładnie analizować sprzęt, porównywać rozwiązania, sprawdzać, jak działają firmy i co sprawia, że jedne produkty i pomysły biznesowe odnoszą sukces, a inne nie. Angażuję się również w rozwijanie narzędzi opartych na AI i eksperymentowanie z różnymi technologiami. Obecnie szukam swojej pierwszej możliwości zdobycia doświadczenia zawodowego.',
+        sec_projects: '02 // Projekty i analizy',
+        p1_title: 'Asystent AI na Discorda',
+        p1_sub: 'Rozwój z pomocą AI · Routing modeli · OpenRouter / Groq / Gemini',
+        p1_b1: 'Pracowałem nad rozwijaniem i konfiguracją asystenta AI na Discordzie, wykorzystującego różne modele i platformy AI do konkretnych zadań, m.in. rozmów, dyskusji o produktach i researchu w internecie.',
+        p1_b2: 'Pracowałem nad routingiem modeli zależnym od zadania, wyszukiwaniem w sieci z linkami do źródeł, pamięcią rozmów, cooldownami i mechanizmami przełączania między dostawcami.',
+        p1_b3: 'Testowałem różne modele, porównywałem ich możliwości, szybkość i koszty oraz szukałem sposobów na ograniczenie niepotrzebnego zużycia tokenów i kontrolę kosztów działania.',
+        p2_title: 'Research Produktów i Analiza Rynku',
+        p2_meta: 'WŁASNE ANALIZY',
+        p2_sub: 'Technologia Konsumencka · Peryferia Gamingowe · Sourcing Międzynarodowy',
+        p2_b1: 'Analizuję i porównuję sprzęt komputerowy oraz peryferia gamingowe, zwracając uwagę na specyfikacje, materiały, rozwiązania konstrukcyjne, kompromisy inżynieryjne i rzeczywiste różnice między produktami.',
+        p2_b2: 'Interesuję się sposobem wyceniania, promowania i sprzedawania produktów, a także międzynarodowym sourcingiem, kosztami produkcji, logistyką i ich wpływem na końcową ofertę.',
+        sec_edu: '03 // Edukacja',
+        edu_title: 'Liceum Ogólnokształcące · Polska',
+        edu_date: 'MATURA 2027',
+        edu_desc: 'Obecnie kończę liceum. Poza szkołą samodzielnie rozwijam zainteresowania związane z technologią, biznesem, ekonomią i programowaniem.',
+        sec_skills: '04 // Umiejętności i narzędzia',
+        skills: ['Research Produktów', 'Research Konkurencji', 'Narzędzia i API AI', 'Testowanie Modeli', 'Prompt & Context Design', 'Kontrola Kosztów', 'Research Sourcingu i Cen', 'Myślenie Systemowe'],
+        sec_langs: '05 // Języki',
+        l1_lbl: 'Polski', l1_val: 'Ojczysty',
+        l2_lbl: 'Angielski', l2_val: 'Poziom roboczy',
+        sec_focus: '06 // Obszary zainteresowań',
+        f1: 'Marketing / Growth',
+        f2: 'Research Produktów i Rynku',
+        f3: 'Technologia i AI',
+        toast_copied: 'SKOPIOWANO: '
       }
     };
 
@@ -697,11 +549,6 @@ pl: {
 
     const copyBtn = document.getElementById('copy-email');
     copyBtn.textContent = CONTACT_EMAIL;
-
-    document.getElementById('fullsite-nav').href = FULL_SITE_URL;
-    const boxLink = document.getElementById('fullsite-box-link');
-    boxLink.href = FULL_SITE_URL;
-    boxLink.textContent = FULL_SITE_URL.replace(/^https?:\/\//, '') + ' ↗';
 
     function applyLang(next) {
       lang = next;
@@ -715,7 +562,9 @@ pl: {
       const d = I18N[next];
       document.querySelectorAll('[data-i18n]').forEach((el) => {
         const key = el.getAttribute('data-i18n');
-        if (d[key]) el.textContent = d[key];
+        if (Object.prototype.hasOwnProperty.call(d, key)) {
+          el.textContent = d[key];
+        }
       });
 
       const skillsEl = document.getElementById('skills-list');
@@ -736,7 +585,18 @@ pl: {
 
     const toast = document.getElementById('toast');
     copyBtn.addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(CONTACT_EMAIL); } catch {}
+      try {
+        await navigator.clipboard.writeText(CONTACT_EMAIL);
+      } catch {
+        const temp = document.createElement('textarea');
+        temp.value = CONTACT_EMAIL;
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        temp.remove();
+      }
       toast.textContent = I18N[lang].toast_copied + CONTACT_EMAIL;
       toast.classList.add('show');
       setTimeout(() => toast.classList.remove('show'), 2200);
